@@ -1,6 +1,6 @@
 name: advanced_music_player
 description: "A powerful and customizable audio player plugin for Flutter, featuring background playback, queue management, and reactive UI widgets."
-version: 0.0.1
+version: 0.0.2
 repository: https://github.com/Shelvin46/advanced_music_player
 
 environment:
